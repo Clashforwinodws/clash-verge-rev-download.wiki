@@ -8,7 +8,7 @@
 
 如果你尚未安装软件，建议先阅读：
 
-* [[System-Requirements-Guide]]
+* [[System-Requirements]]
 * [[Clash-Verge-Rev-Installation-Guide]]
 
 ---

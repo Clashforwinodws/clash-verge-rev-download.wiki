@@ -3709,14 +3709,4 @@ Hysteria 2
 
 ---
 
-## 参考资料
-
-本文涉及 Hysteria 2 服务端字段、TLS、认证、混淆、QUIC、端口跳跃以及 Mihomo Hysteria2 节点字段时，应优先以当前版本官方文档为准。
-
-* Hysteria 2 服务端文档：[Hysteria 2 Server Documentation](https://v2.hysteria.network/zh/docs/getting-started/Server/?utm_source=chatgpt.com)
-* Hysteria 2 完整服务端配置：[Hysteria 2 Full Server Config](https://v2.hysteria.network/zh/docs/advanced/Full-Server-Config/?utm_source=chatgpt.com)
-* Hysteria 2 客户端配置：[Hysteria 2 Full Client Config](https://v2.hysteria.network/zh/docs/advanced/Full-Client-Config/?utm_source=chatgpt.com)
-* Hysteria 2 URI Scheme：[Hysteria 2 URI Scheme](https://v2.hysteria.network/zh/docs/developers/URI-Scheme/?utm_source=chatgpt.com)
-* Mihomo Hysteria2 配置：[Mihomo Hysteria2 Documentation](https://wiki.metacubex.one/config/proxies/hysteria2/?utm_source=chatgpt.com)
-
 > **安全提示：** Wiki 示例中的域名、邮箱、密码、证书路径均为占位内容。部署自己的服务器时，请替换为真实配置；不要将真实密码、私钥或包含认证信息的 Hysteria2 URI 提交到公开 GitHub 仓库。

@@ -1,5 +1,3 @@
-# Slow Connection Speed
-
 # Clash Verge Rev 连接速度慢怎么办？完整排查与优化指南
 
 使用 Clash Verge Rev 时，“连接速度慢”是一个很容易被误判的问题。
